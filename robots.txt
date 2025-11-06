@@ -1,0 +1,59 @@
+# robots.txt for nicky-syam-rijal.com
+# Generated: 2023-10-15
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://nicky-syam-rijal.com/sitemap.xml
+
+# Allow search engines to crawl important content
+Allow: /assets/images/
+Allow: /css/
+Allow: /js/
+
+# Block admin and development files
+Disallow: /admin/
+Disallow: /*.json$ Disallow: /data/
+Disallow: /node_modules/
+Disallow: /.git/
+Disallow: /src/
+
+# Block duplicate content
+Disallow: /#$ Disallow: /*?*
+
+# Allow specific JSON files for structured data
+Allow: /data/blog-posts.json
+
+# Crawl delay (be nice to servers)
+Crawl-delay: 1
+
+# Special rules for major search engines
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0.5
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 1
+
+# Block unwanted bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+# Allow image indexing for SEO
+User-agent: Googlebot-Image
+Allow: /assets/images/
+
+User-agent: msnbot-media
+Allow: /assets/images/
